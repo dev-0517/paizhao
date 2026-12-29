@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: photo-question-agent
+Version: 0.1.0
+Summary: 拍照识题 Agent：图片识题、联网解题、收藏管理、JWT 登录、历史会话和 SSE 流式输出
+Requires-Python: >=3.13
+Requires-Dist: fastapi>=0.115
+Requires-Dist: uvicorn[standard]>=0.34
+Requires-Dist: python-multipart>=0.0.20
+Requires-Dist: sqlalchemy>=2.0
+Requires-Dist: pydantic-settings>=2.7
+Requires-Dist: pyjwt>=2.10
+Requires-Dist: bcrypt>=4.2
+Requires-Dist: langchain>=1.0
+Requires-Dist: langchain-openai>=1.0
+Requires-Dist: langchain-community>=0.4
+Requires-Dist: tavily-python>=0.7
+Requires-Dist: ddgs>=9.0
+Requires-Dist: myapplication>=0.1.0
+Requires-Dist: pydantic>=2.14.4
+Requires-Dist: langchain-core>=1.9.8
+Requires-Dist: python-dotenv>=1.2.5
